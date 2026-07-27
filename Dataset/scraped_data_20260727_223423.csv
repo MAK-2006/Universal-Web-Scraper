@@ -1,0 +1,9 @@
+﻿URL,Website Type,Title,Headings,Paragraphs,Images (URLs),Links (URLs),Total Headings,Total Paragraphs,Total Images,Total Links
+http://127.0.0.1:5500/datasets/sample.html,General Website,My Test Page - Web Scraper Practice,"Welcome to My Test Website
+About Us",This is a test paragraph for my scraper. It contains sample text to test extraction.,"https://picsum.photos/300/200?random=1
+https://picsum.photos/300/200?random=2
+https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?w=300&h=200&fit=crop","https://www.google.com
+https://www.youtube.com
+https://www.wikipedia.org
+https://www.python.org
+https://quotes.toscrape.com",2,1,3,5

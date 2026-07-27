@@ -1,0 +1,31 @@
+{
+  "url": "http://127.0.0.1:5500/datasets/sample.html",
+  "title": "My Test Page - Web Scraper Practice",
+  "headings": [
+    "Welcome to My Test Website",
+    "About Us"
+  ],
+  "paragraphs": [
+    "This is a test paragraph for my scraper. It contains sample text to test extraction."
+  ],
+  "images": [
+    "https://picsum.photos/300/200?random=1",
+    "https://picsum.photos/300/200?random=2",
+    "https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?w=300&h=200&fit=crop"
+  ],
+  "links": [
+    "https://www.google.com",
+    "https://www.youtube.com",
+    "https://www.wikipedia.org",
+    "https://www.python.org",
+    "https://quotes.toscrape.com"
+  ],
+  "statistics": {
+    "total_headings": 2,
+    "total_paragraphs": 1,
+    "total_images": 3,
+    "total_links": 5
+  },
+  "website_type": "General Website",
+  "scraped_at": "2026-07-27T22:34:23.381959"
+}
